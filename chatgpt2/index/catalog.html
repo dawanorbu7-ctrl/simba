@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products – Vehicle Solutions</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="./catalog.html" class="active">Catalog</a>
+    </nav>
+    <h2>Vehicle Solutions</h2>
+    <div class="nav-icons">
+        <span class="icon">Search</span>
+       
+<a href="javascript:void(0)" onclick="toggleCart()">
+    Cart(<span id="cartCount">0</span>)
+</a>  
+       
+    </div>
+</header>
+
+<main class="catalog-container">
+    <h1 class="page-title">Products</h1>
+
+    <div class="filter-bar">
+        <div class="filter-stats">
+            <span id="item-count">11 items</span>
+        </div>
+    </div>
+
+    <div class="catalog-grid" id="productGrid">
+        </div>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <h2>Join the ride</h2>
+        <p>Subscribe for exclusive offers and adventure tips.</p>
+    </div>
+    <div class="footer-input-group">
+        <input type="email" placeholder="Email address" id="emailInput">
+        <button id="signUpBtn">Sign up</button>
+    </div>
+</footer>
+
+<div id="cartOverlay" onclick="closeCart()"></div>
+
+<div id="cartDrawer" class="cart-drawer">
+  <div class="cart-header">
+    <div class="cart-title-row">
+      <h1>Cart</h1>
+      <span id="cartHeaderCount" class="count-badge">0</span>
+    </div>
+    <button onclick="closeCart()">✕</button>
+  </div>
+
+  <div id="cartItemsContainer" class="cart-content-area"></div>
+
+  <div class="cart-footer">
+    <div class="discount-tab">
+      <span>Discount</span>
+      <span>+</span>
+    </div>
+
+    <div class="summary-section">
+      <div class="total-row">
+        <span class="label">Estimated total</span>
+        <span id="estimatedTotal" class="total-amount">Rs. 0.00 INR</span>
+      </div>
+      <p class="tax-info">Taxes and shipping calculated at checkout.</p>
+      <button class="checkout-btn">Check out</button>
+    </div>
+  </div>
+</div>
+
+<script src="../js/catalog.js"></script>
+
+</body>
+</html>
